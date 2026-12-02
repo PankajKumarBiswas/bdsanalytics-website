@@ -7,153 +7,361 @@
 <title>Data & Service Delivery Solutions | IT Consulting & Technology Services</title>
 
 <style>
-body{
-    font-family: Arial, sans-serif;
-    max-width: 1100px;
-    margin:auto;
-    padding:40px;
-    line-height:1.7;
-    color:#333;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-h1{
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+.hero{
+    background:linear-gradient(135deg,#0f62fe,#0043ce);
+    color:white;
+    padding:60px 30px;
+    border-radius:16px;
+    margin:30px 0;
+    text-align:center;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+.hero h1{
+    font-size:2.8rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+.hero-buttons{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 24px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    margin:8px;
+    transition:all 0.3s ease;
+}
+
+.btn-primary{
+    background:white;
+    color:#0f62fe;
+}
+
+.btn-primary:hover{
+    background:#e8efff;
+    transform:translateY(-2px);
+}
+
+.btn-linkedin{
+    background:#0077B5;
+    color:white;
+}
+
+.btn-linkedin:hover{
+    background:#005f8e;
+    transform:translateY(-2px);
+}
+
+.section{
+    background:white;
+    margin-bottom:25px;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.06);
+}
+
+.section h2{
+    color:#0f62fe;
+    margin-bottom:20px;
+    border-bottom:2px solid #e5ecff;
+    padding-bottom:10px;
+}
+
+.business-info{
+    background:#f8f9fc;
+    padding:20px;
+    border-radius:10px;
+}
+
+.business-info p{
+    margin-bottom:10px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.contact-card{
+    background:#f8f9fc;
+    padding:20px;
+    border-radius:10px;
+    border-left:4px solid #0f62fe;
+}
+
+.contact-card h3{
     color:#0f62fe;
     margin-bottom:10px;
 }
 
-h2{
+a{
     color:#0f62fe;
-    margin-top:40px;
+    text-decoration:none;
 }
 
-.hero{
-    background:#f5f9ff;
-    padding:30px;
-    border-radius:10px;
+a:hover{
+    text-decoration:underline;
 }
 
-.business-info{
-    background:#f8f8f8;
-    padding:20px;
+.linkedin-button{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:#0077B5;
+    color:white;
+    padding:14px 22px;
     border-radius:8px;
-    margin-top:20px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:25px;
+}
+
+.linkedin-button:hover{
+    background:#005f8e;
+    text-decoration:none;
 }
 
 .footer{
-    margin-top:50px;
-    border-top:1px solid #ddd;
-    padding-top:20px;
+    text-align:center;
+    padding:30px 0;
+    color:#777;
     font-size:14px;
+}
+
+@media (max-width:768px){
+
+    body{
+        font-size:16px;
+    }
+
+    .container{
+        width:95%;
+    }
+
+    .hero{
+        padding:40px 20px;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    .section{
+        padding:20px;
+    }
+
+    .btn{
+        display:block;
+        width:100%;
+        margin:10px 0;
+    }
+
+    .linkedin-button{
+        width:100%;
+        justify-content:center;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<div class="container">
+
 <div class="hero">
-<h1>Data & Service Delivery Solutions</h1>
+    <h1>Data & Service Delivery Solutions</h1>
 
-<p>
-India-based technology consulting and service delivery practice helping organizations
-improve IT operations, cloud infrastructure, Microsoft 365 environments,
-data platforms, and enterprise technology services.
-</p>
+    <p>
+        India-based technology consulting and service delivery practice helping organizations
+        improve IT operations, cloud infrastructure, Microsoft 365 environments,
+        data platforms, and enterprise technology services.
+    </p>
+
+    <div class="hero-buttons">
+
+        <a href="https://bdsanalytics.net"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-primary">
+           Visit Website
+        </a>
+
+        <a href="https://www.linkedin.com/in/pankaj-kumar-biswas"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-linkedin">
+           Connect on LinkedIn
+        </a>
+
+    </div>
 </div>
 
 <div class="section">
-<h2>About Founder</h2>
 
-<p>
-Founded by <strong>Pankaj Kumar Biswas</strong>, an IT infrastructure and service delivery
-professional with experience supporting enterprise platforms, cloud services,
-Microsoft 365 environments, technology operations, and business-focused IT initiatives.
-</p>
+    <h2>About Founder</h2>
 
-<p>
-The organization helps clients improve operational efficiency, technology
-governance, service management practices, cloud adoption, and business technology outcomes.
-</p>
+    <p>
+        Founded by <strong>Pankaj Kumar Biswas</strong>, an IT Infrastructure and Service Delivery
+        professional with experience supporting enterprise platforms, cloud services,
+        Microsoft 365 environments, technology operations, and business-focused IT initiatives.
+    </p>
+
+    <br>
+
+    <p>
+        The organization helps clients improve operational efficiency, technology governance,
+        service management practices, cloud adoption, and business technology outcomes.
+    </p>
+
 </div>
 
 <div class="section">
-<h2>Services</h2>
 
-<ul>
-<li><strong>Microsoft 365 Consulting</strong></li>
-<li><strong>Cloud & Infrastructure Services</strong></li>
-<li><strong>Service Delivery Management</strong></li>
-<li><strong>IT Operations & Support</strong></li>
-<li><strong>Data Analytics & Reporting</strong></li>
-<li><strong>Technology Advisory</strong></li>
-</ul>
+    <h2>Services</h2>
+
+    <ul>
+        <li><strong>Microsoft 365 Consulting</strong></li>
+        <li><strong>Cloud & Infrastructure Services</strong></li>
+        <li><strong>Service Delivery Management</strong></li>
+        <li><strong>IT Operations & Support</strong></li>
+        <li><strong>Data Analytics & Reporting</strong></li>
+        <li><strong>Technology Advisory</strong></li>
+    </ul>
+
 </div>
 
 <div class="section">
-<h2>Business Information</h2>
 
-<div class="business-info">
+    <h2>Business Information</h2>
 
-<p>
-<strong>Legal Name:</strong> PANKAJ KUMAR BISWAS
-</p>
+    <div class="business-info">
 
-<p>
-<strong>Commercial Name:</strong> Data & Service Delivery Solutions
-</p>
+        <p><strong>Legal Name:</strong> PANKAJ KUMAR BISWAS</p>
 
-<p>
-<strong>Business Structure:</strong> GST Registered Proprietorship
-</p>
+        <p><strong>Commercial Name:</strong> Data & Service Delivery Solutions</p>
 
-<p>
-<strong>Service Coverage:</strong> India-based consulting and technology services
-</p>
+        <p><strong>Business Structure:</strong> GST Registered Proprietorship</p>
 
-</div>
+        <p><strong>Service Coverage:</strong> India-based Consulting and Technology Services</p>
+
+    </div>
+
 </div>
 
 <div class="section">
-<h2>Technology Focus Areas</h2>
 
-<ul>
-<li>Microsoft 365 Administration & Governance</li>
-<li>Cloud Operations & Infrastructure Management</li>
-<li>Enterprise IT Service Management</li>
-<li>Data & Reporting Solutions</li>
-<li>Technology Modernization Initiatives</li>
-<li>Business Process Optimization</li>
-</ul>
+    <h2>Technology Focus Areas</h2>
+
+    <ul>
+        <li>Microsoft 365 Administration & Governance</li>
+        <li>Cloud Operations & Infrastructure Management</li>
+        <li>Enterprise IT Service Management (ITSM)</li>
+        <li>Data & Reporting Solutions</li>
+        <li>Technology Modernization Initiatives</li>
+        <li>Business Process Optimization</li>
+    </ul>
+
 </div>
 
 <div class="section">
-<h2>Contact</h2>
 
-<p>
-<strong>Email:</strong>
-pankajkumarbiswas@bdsanalytics.net
-</p>
+    <h2>Contact</h2>
 
-<p>
-<strong>Location:</strong>
-Bhopal, Madhya Pradesh, India
-</p>
+    <div class="contact-grid">
 
-<p>
-<strong>Website:</strong>
-https://bdsanalytics.net
-</p>
+        <div class="contact-card">
+            <h3>📧 Email</h3>
+            <a href="mailto:pankajkumarbiswas@bdsanalytics.net">
+                pankajkumarbiswas@bdsanalytics.net
+            </a>
+        </div>
 
-<p>
-<strong>LinkedIn:</strong>
-Add your LinkedIn profile link here
-</p>
+        <div class="contact-card">
+            <h3>🌐 Website</h3>
+            <a href="https://bdsanalytics.net"
+               target="_blank"
+               rel="noopener noreferrer">
+               https://bdsanalytics.net
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>📍 Location</h3>
+            Bhopal, Madhya Pradesh, India
+        </div>
+
+    </div>
+
+    <br>
+
+    <a href="https://www.linkedin.com/in/pankaj-kumar-biswas"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="linkedin-button">
+
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="22"
+             height="22"
+             fill="white"
+             viewBox="0 0 24 24">
+
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.94v5.666H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.604 0 4.269 2.372 4.269 5.455v6.286zM5.337 7.433a2.063 2.063 0 110-4.126 2.063 2.063 0 010 4.126zM7.119 20.452H3.555V9h3.564v11.452z"/>
+        </svg>
+
+        View LinkedIn Profile
+
+    </a>
+
 </div>
 
 <div class="footer">
-<p>
-© 2026 Data & Service Delivery Solutions.
-All rights reserved.
-</p>
+    <p>
+        © 2026 Data & Service Delivery Solutions. All Rights Reserved.
+    </p>
+</div>
+
 </div>
 
 </body>
